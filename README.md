@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-u--pad1221--the--funniest--lazy--one--liner--f1153ad7-ff69b4)](https://make.fun/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
-[![owner](https://img.shields.io/badge/owner-shelbyxxx1-blue)](https://make.fun/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
-[![repo](https://img.shields.io/badge/repo-funniest--lazy--one--liner-green)](https://make.fun/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![make.fun](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![rank](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/shelbyxxx1/funniest-lazy-one-liner/rank.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
+[![reward](https://make.fun/badge/u-pad1221-the-funniest-lazy-one-liner-f1153ad7/shelbyxxx1/funniest-lazy-one-liner/reward.svg)](https://make.fun/bounty/u-pad1221-the-funniest-lazy-one-liner-f1153ad7)
 
 # Funniest Lazy One-Liner
 
